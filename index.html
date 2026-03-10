@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barista Blitz: The Even-Odd Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<center>
+    <div class="cafe-header">
+        <h1>☕ BARISTA BLITZ ☕</h1>
+        <h3>Instructions:</h3>
+        <p id="instructions">Sort the beans before the morning rush! To play, you have to look at the number and if it's even click the even button and if it's odd click the odd button. to win you ahve to score more than 15 points before the timer finishes and if you score less you loose and you have to start another shift and practice agian. If you get one wrong you have to start agian! Good luck!!! </p>
+    </div>
+</center>
+
+    <div class="stats-container">
+        <div class="stat-box">
+            <h3>TIMER</h3>
+            <p id="timer-display">60</p>
+        </div>
+        <div class="stat-box">
+            <h3>SCORE</h3>
+            <p id="score-display">0</p>
+        </div>
+        <div class="stat-box">
+            <h3>BEST SCore</h3>
+            <p id="best-score-display">0</p>
+        </div>
+        <div class="stat-box">
+            <h3>LIVES</h3>
+            <div id="lives-display">☕☕☕</div>
+        </div>
+    </div>
+
+    <div id="game-area">
+        <div class="order-tag">NEW ORDER</div>
+        <div id="number-display">??</div>
+        <div class="button-container">
+            <button id="even-btn" class="coffee-btn">COFFEE (Even)</button>
+            <button id="odd-btn" class="coffee-btn">ESPRESSO (Odd)</button>
+        </div>
+    </div>
+
+    
+    <div id="game-over-screen">
+        <div class="overlay-card">
+            <h1 id="end-message">SHIFT ENDED</h1>
+            <p id="final-score-text">Score: 0</p>
+            <button id="replay-btn">START NEW SHIFT</button>
+        </div>
+    </div>
+
+    <script src="main.js">
+
+    </script>
+</body>
+</html>
